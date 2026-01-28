@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# OpenCV / face data
+dataset/
+data/
+faces/
+images/
+
+# Model files (optional)
+*.joblib
+*.pkl
+
+# Excel attendance files
+*.xlsx
+*.csv
+
+# OS junk
+.DS_Store
